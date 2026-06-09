@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.bidamax",
+      "sha256_cert_fingerprints": [
+        "2F:24:21:BF:0D:01:D4:27:E4:89:71:AE:E7:E4:3F:E4:D8:42:CC:F9:BA:36:46:D8:AA:BD:75:5B:B4:13:F2:64"
+      ]
+    }
+  }
+]
